@@ -1,0 +1,13 @@
+node_modules/
+bot/node_modules/
+data/
+bot/database
+bot/database.image-backup/
+*.log
+.env
+.env.*
+!.env.example
+db.json
+*.db
+.local/
+__pycache__/
